@@ -1,0 +1,71 @@
+.icon {
+    display: inline-block; 
+    width: 32px;  
+    height: 32px; 
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    vertical-align: middle; 
+    image-rendering: pixelated; 
+}
+.icon-small{
+    display: inline-block; 
+    width: 24px;  
+    height: 24px; 
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    vertical-align: middle; 
+    image-rendering: pixelated; 
+
+}
+.icon-favorite {
+    background-image: url('../assets/icons/favorite.png');
+}
+
+.icon-user {
+    background-image: url('../assets/icons/user.png');
+}
+
+.icon-close {
+    background-image: url('../assets/icons/close.png');
+}
+.icon-search {
+    background-image: url('../assets/icons/search.png');
+}
+.icon-add {
+    background-image: url('../assets/icons/add.png');
+}
+.icon-arrow-right {
+    background-image: url('../assets/icons/arrow-right.png');
+}
+.icon-arrow-left {
+    background-image: url('../assets/icons/arrow-left.png');
+}
+.icon-comment {
+    background-image: url('../assets/icons/coment.png');
+}
+.icon-detail {
+    background-image: url('../assets/icons/detail.png');
+}
+.icon-edit {
+    background-image: url('../assets/icons/edit.png');
+}
+.icon-eraser {
+    background-image: url('../assets/icons/erarser.png');
+}
+.icon-flag {
+    background-image: url('../assets/icons/flag.png');
+}
+.icon-navstar {
+    background-image: url('../assets/icons/navstar.png');
+}
+.icon-save {
+    background-image: url('../assets/icons/save.png');
+}
+.icon-select {
+    background-image: url('../assets/icons/select.png');
+}
+.icon-send {
+    background-image: url('../assets/icons/send.png');
+}

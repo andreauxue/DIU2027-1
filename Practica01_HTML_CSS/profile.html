@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mi Perfil</title>
+        <link rel="stylesheet" href="css/stylesheet.css">
+        <link rel="stylesheet" href="css/components.css">
+        <link rel="stylesheet" href="css/icons.css">
+    </head>
+    <body>
+<header class="column-form">
+    <div class="principal-header">
+        <img src="assets/images/Logo.png" alt="Logo de la plataforma" class="image-logo">
+        <div class="row-form" style="align-items: flex-end;">
+            <div class="user-profile">
+                <span class="icon icon-user"></span>
+            </div>
+            <p class="user-name">Angie_172</p>
+        </div>
+    </div>
+    
+    <nav class="navegation">
+        <ul>
+            <li>
+                <a class="button-header" href="index.html">
+                    <span class="icon-small icon-navstar"></span> Inicio</a>
+            </li>
+            <li>
+                <a class="button-header" href="favorites.html">
+                    <span class="icon-small icon-navstar"></span> Favoritos</a>
+            </li>
+            <li>
+                <a class="button-header" href="myPosts.html">
+                    <span class="icon-small icon-navstar"></span> Mis publicaciones</a>
+            </li>
+            <li>
+                <a class="button-header button-header-active" href="profile.html">
+                    <span class="icon-small icon-navstar"></span> Perfil</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main class="content column-form">
+    <div class="column-content-two">
+        <section class="card column-left">
+            <div class=" column-content">
+                <div class="column-form-sm">
+                    <img src="assets/references/Referencia3.jpg" alt="Logo de la plataforma" class="image-content-xl">
+                    <div class="badge badge-encontrado">ESTATUS: Feliz</div>
+                    <div class="card">
+                        <h3 style="color: var(--accent-blue);">Objetos encontrados</h3>
+                        <a>5 objetos</a>
+
+                    </div>
+                    <div class="card">
+                        <h3 style="color: var(--accent-yellow);">Objetos perdidos</h3>
+                        <a>5 objetos</a>
+
+                    </div>
+                    <div class="card">
+                        <h3 style="color: var(--accent-green);">Objetos devueltos</h3>
+                        <a>5 objetos</a>
+
+                    </div>
+                </div>
+                <div class="column-form">
+                    <h1>Angie_172</h1>
+                    <div>
+                        <label for="titulo" class="label-pink">Ingresó: </label>
+                        <p>El 15 de octubre de 2023</p>
+                    </div>
+                    <h2>Acerca de mí</h2>
+                    <p>Hola, soy Angie_172, una persona apasionada por la tecnología y la creatividad. 
+                        Me encanta explorar nuevas ideas y compartir mis experiencias con los demás. 
+                        En mi tiempo libre, disfruto de la lectura, el arte y la música. 
+                        Siempre estoy dispuesta a ayudarte si necesitas encontrar un objeto, pasa por mi perfil y si encuentras algo que es tuyo, contactame.</p>
+                        <div class="card">
+                            <h2>Amigos</h2>
+                            <div class="grid-table" style="gap: var(--space-sm);">
+                                <div class="friend-item">
+                                    <div class="user-profile-small">
+                                        <span class="icon icon-user"></span>
+                                    </div>
+                                    <p class="user-name">Gradient_095</p>
+                                </div>
+                                <div class="friend-item">
+                                    <div class="user-profile-small">
+                                        <span class="icon icon-user"></span>
+                                    </div>
+                                    <p class="user-name">Gradient_095</p>
+                                </div>
+                                <div class="friend-item">
+                                    <div class="user-profile-small">
+                                        <span class="icon icon-user"></span>
+                                    </div>
+                                    <p class="user-name">Alexis_789</p>
+                                </div>
+                                <div class="friend-item">
+                                    <div class="user-profile-small">
+                                        <span class="icon icon-user"></span>
+                                    </div>
+                                    <p class="user-name">Yuri_097</p>
+                                </div>
+                                <div class="friend-item">
+                                    <div class="user-profile-small">
+                                        <span class="icon icon-user"></span>
+                                    </div>
+                                    <p class="user-name">Rosy_095</p>
+                                </div>
+                                <div class="friend-item">
+                                    <div class="user-profile-small">
+                                        <span class="icon icon-user"></span>
+                                    </div>
+                                    <p class="user-name">Mary_026</p>
+                                </div>
+                                <div class="friend-item">
+                                    <div class="user-profile-small">
+                                        <span class="icon icon-user"></span>
+                                    </div>
+                                    <p class="user-name">Venus_95</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <aside class="column-right">
+                    <div class="card column-form">
+                <h2>Publicar objeto</h2>
+                <form action="#" class="column-form-sm">
+                    <label for="titulo">Nombre del objeto</label>
+                    <input type="text" id="titulo" name="titulo" placeholder="Ej.Mochila" required>
+
+                    <label for="estatus">Estatus</label>
+                    <select id="estatus" name="estatus" required>
+                        <option value="predeterminado">Selecciona una opción</option>
+                        <option value="perdido">Perdido</option>
+                        <option value="encontrado">Encontrado</option>
+                        <option value="recuperado">Recuperado</option>
+                    </select>
+
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" name="descripcion" placeholder="Ej. Azul, grande, con estampado..." required></textarea>
+                    
+                    <label for="lugar">Lugar de extravio</label>
+                    <input type="text" id="lugar" name="lugar" placeholder="Ej. Parque Central" required>
+
+                    <label for="fecha">Fecha de extravio</label>
+                    <input type="date" id="fecha" name="fecha">
+
+                    <label for="imagen">Imagen del objeto</label>
+                    <input type="file" id="imagen" name="imagen" accept="image/*">
+
+                    <button type="submit" class="button-primary">
+                        <span class="icon-small icon-send"></span> Publicar</button>
+                </form>
+            </div>
+        </aside>
+
+    </div>
+</main>
+<footer class="column-form">
+    <nav class="navegation">
+        <ul>
+            <li>
+                <a class="button-footer " href="index.html">
+                    <span class="icon-small icon-navstar"></span> Inicio</a>
+            </li>
+            <li>
+                <a class="button-footer" href="favorites.html">
+                    <span class="icon-small icon-navstar"></span> Favoritos</a>
+            </li>
+            <li>
+                <a class="button-footer" href="myPosts.html">
+                    <span class="icon-small icon-navstar"></span> Mis publicaciones</a>
+            </li>
+            <li>
+                <a class="button-footer" href="profile.html">
+                    <span class="icon-small icon-navstar"></span> Perfil</a>
+            </li>
+        </ul>
+    </nav>
+    <p>&copy; 2026 Hey object!. Todos los derechos reservados.</p>
+</footer>
+    </body>
+</html>

@@ -1,0 +1,172 @@
+/* Importación de las tipografías */
+
+/* Importación de la tipografía "Press Start 2P" */
+@font-face {
+    font-family: 'Press Start 2P';
+    src: url('../assets/fonts/PressStart2P-Regular.ttf') format('truetype');
+    font-weight: 400; 
+    font-style: normal;
+}
+
+/* Importación de la tipografía "Dosis" */
+@font-face {
+    font-family: 'Dosis';
+    src: url('../assets/fonts/Dosis-Regular.ttf') format('truetype');
+    font-weight: 400; 
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Dosis';
+    src: url('../assets/fonts/Dosis-Bold.ttf') format('truetype');
+    font-weight: 700; 
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Dosis';
+    src: url('../assets/fonts/Dosis-ExtraBold.ttf') format('truetype');
+    font-weight: 800; 
+    font-style: normal;
+}
+
+/*VARIABLES DE COLOR Y MEDIDAS*/
+:root{
+    /*Tipografia*/
+    --title-font: 'Press Start 2P', cursive;
+    --text-font: 'Dosis', sans-serif;
+
+    /*Colores*/
+    --background-color: #000000;
+    --neon-green: #11FF00;
+    --dark-green: #365537;
+    --neon-pink: #FF00AE;
+    --pink: #FF74D3;
+    --white: #FFFFFF;
+    --accent-yellow: #FFCC00;
+    --accent-blue: #2F9EFF;
+    --accent-green: #34C759;
+    --accent-red: #FF383C;
+
+    /*Medidas de espacio*/
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 32px;
+
+    /* Medidas de fuente */
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 20px;
+    --font-size-xl: 24px;
+
+    /*Somras*/
+    --shadow-card: 8px 8px 1px 0px var(--dark-green);
+    --shadow-red: 0px 0px 8px 2px  var(--accent-red);
+    --shadow-green: 0px 0px 8px 2px var(--neon-green);
+    --shadow-pink: 0px 0px 8px 2px var(--neon-pink);
+    --shadow-image: 0px 0px 8px 0px var(--neon-green);
+    
+}
+
+/* Estilos generales */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--white);
+    font-family: var(--text-font);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+img {
+    display: block;
+
+    max-width: 100%;
+}
+
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+
+a {
+    color: inherit;
+}
+
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+
+h1 {
+    margin-bottom: 2px;
+
+    font-size:
+        clamp(
+            1.5rem,
+            3vw,
+            2rem
+        );
+
+    font-weight: 400;
+}
+
+
+h2 {
+    margin-bottom:
+        var(--padding-xs);
+
+    font-size:
+        clamp(
+            1.35rem,
+            3vw,
+            1.8rem
+        );
+
+    font-weight: 400;
+}
+
+
+h3 {
+    margin-bottom:
+        var(--padding-xs);
+
+    font-size: 1.2rem;
+
+    font-weight: 400;
+}
+
+
+p {
+    line-height: 1.4;
+}
+
+
+strong {
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+
+
+

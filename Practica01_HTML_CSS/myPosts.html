@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mis publicaciones</title>
+        <link rel="stylesheet" href="css/stylesheet.css">
+        <link rel="stylesheet" href="css/components.css">
+        <link rel="stylesheet" href="css/icons.css">
+    </head>
+    <body>
+
+<header class="column-form">
+    <div class="principal-header">
+        <img src="assets/images/Logo.png" alt="Logo de la plataforma" class="image-logo">
+        <div class="row-form" style="align-items: flex-end;">
+            <div class="user-profile">
+                <span class="icon icon-user"></span>
+            </div>
+            <p class="user-name">Angie_172</p>
+        </div>
+    </div>
+    
+    <nav class="navegation">
+        <ul>
+            <li>
+                <a class="button-header" href="index.html">
+                    <span class="icon-small icon-navstar"></span> Inicio</a>
+            </li>
+            <li>
+                <a class="button-header " href="favorites.html">
+                    <span class="icon-small icon-navstar"></span> Favoritos</a>
+            </li>
+            <li>
+                <a class="button-header  button-header-active" href="myPosts.html">
+                    <span class="icon-small icon-navstar"></span> Mis publicaciones</a>
+            </li>
+            <li>
+                <a class="button-header" href="profile.html">
+                    <span class="icon-small icon-navstar"></span> Perfil</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main class="content column-form">
+    <div class="column-content-two">
+        <div class="column-form">
+        <section>
+            <form action="#" class="search-form">
+                <input type="text" placeholder="Busca un objeto">
+                <button type="submit" class="button-primary">
+                    <span class="icon-small icon-search"></span> Buscar</button>
+            </form>
+        </section>
+        <div class="column-content">
+
+        <aside class="column-left">
+            <div class="card column-form">
+                <h2>Filtros de búsqueda</h2>
+                <div class="row-form" style="gap: var(--space-sm);">
+                    <input type="checkbox" id="perdido" name="Estatus">
+                    <label for="perdido">Estatus</label>
+                    
+                </div>
+                <select id="estatus" name="estatus">
+                        <option value="predeterminado">Selecciona una opción</option>
+                        <option value="perdido">Perdido</option>
+                        <option value="encontrado">Encontrado</option>
+                        <option value="recuperado">Recuperado</option>
+                    </select>
+                    <div class="row-form" style="gap: var(--space-sm);">
+                    <input type="checkbox" id="perdido" name="Fecha">
+                    <label for="perdido">Fecha</label>
+                </div>
+                <input type="date" id="fecha" name="fecha">
+
+            </div>
+            <div class="card column-form">
+                <h2>Amigos</h2>
+                <div class="row-form" style="align-items: flex-end;"> 
+                            <div class="user-profile-small">
+                                <span class="icon icon-user"></span>
+                            </div>
+                            <p class="user-name">Venus_95</p>
+                        </div>
+                        <div class="row-form" style="align-items: flex-end;"> 
+                            <div class="user-profile-small">
+                                <span class="icon icon-user"></span>
+                            </div>
+                            <p class="user-name">Gradient_095</p>
+                        </div>
+                        <div class="row-form" style="align-items: flex-end;"> 
+                            <div class="user-profile-small">
+                                <span class="icon icon-user"></span>
+                            </div>
+                            <p class="user-name">Yuri_097</p>
+                        </div>
+                        <div class="row-form" style="align-items: flex-end;"> 
+                            <div class="user-profile-small">
+                                <span class="icon icon-user"></span>
+                            </div>
+                            <p class="user-name">Mary_026</p>
+                        </div>
+            </div>
+        </aside>
+        <section class="column-central">
+            <article class="card">
+                <div class="column-content">
+
+                    <div class="column-form">
+                        <img src="assets/images/peluche_perdido.jpg" alt="Logo de la plataforma" class="image-content-lg">
+                        <div class="badge badge-perdido">Perdido</div>
+                    </div>
+                    <div class="column-form-sm">
+                        <div class="row-header-card"> 
+                            <h2>Cartera</h2>
+                            <div class="row-form" style="align-items: flex-end;"> 
+                            <div class="user-profile-small">
+                                <span class="icon icon-user"></span>
+                            </div>
+                            <p class="user-name">Angie_172</p>
+                        </div>
+                    </div>
+                        
+                        <div>
+                            <label for="titulo" class="label-pink">Descripción: </label>
+                            <p>Peluche de Charmander mediano, color naranja con detalles amarillos.</p>
+                        </div>
+                        <div>
+                            <label for="titulo" class="label-pink">Lugar: </label>
+                            <p>Cafeteria el Cafesín pabellon. Cerca de la Facultad de Ciencias UNAM.</p>
+                        </div>
+                        <div>
+                            <label for="titulo" class="label-pink">Fecha:</label>
+                            <p>05/10/2026</p>
+                        </div>
+                        <div class="row-form" style="justify-content: flex-end; gap: var(--space-sm);">
+                            <button type="submit" class="icon-button" title="Agregar a favoritos">
+                                <span class="icon-small icon-favorite"></span>
+                            </button>
+                            <button type="submit" class="button-primary">
+                                <span class="icon-small icon-edit"></span> Escribe un comentario</button>
+                        </div>
+                        
+                    </div>
+            </div>
+            </article>
+            <article class="card">
+                <div class="column-content">
+
+                    <div class="column-form">
+                        <img src="assets/images/laptop_perdida.jpg" alt="Logo de la plataforma" class="image-content-lg">
+                        <div class="badge badge-recuperado">Recuperado</div>
+                    </div>
+                    <div class="column-form-sm">
+                        <div class="row-header-card"> 
+                            <h2>Mochila</h2>
+                            <div class="row-form" style="align-items: flex-end;"> 
+                            <div class="user-profile-small">
+                                <span class="icon icon-user"></span>
+                            </div>
+                            <p class="user-name">Angie_172</p>
+                        </div>
+                    </div>
+                        
+                        <div>
+                            <label for="titulo" class="label-pink">Descripción: </label>
+                            <p>Laptop de escritorio, color gris y detalles en color negro.</p>
+                        </div>
+                        <div>
+                            <label for="titulo" class="label-pink">Lugar: </label>
+                            <p>Biblioteca central de Ciudad Universitaria.</p>
+                        </div>
+                        <div>
+                            <label for="titulo" class="label-pink">Fecha:</label>
+                            <p>14/09/2026</p>
+                        </div>
+                        <div class="row-form" style="justify-content: flex-end; gap: var(--space-sm);">
+                            <button type="submit" class="icon-button" title="Agregar a favoritos">
+                                <span class="icon-small icon-favorite"></span>
+                            </button>
+                            <button type="submit" class="button-primary">
+                                <span class="icon-small icon-edit"></span> Escribe un comentario</button>
+                        </div>
+                        
+                    </div>
+            </div>
+            </article>
+            <article class="card">
+                <div class="column-content">
+
+                    <div class="column-form">
+                        <img src="assets/images/kindle_perdido.jpg" alt="Logo de la plataforma" class="image-content-lg">
+                        <div class="badge badge-encontrado">Encontrado</div>
+                    </div>
+                    <div class="column-form-sm">
+                        <div class="row-header-card"> 
+                            <h2>Telefono</h2>
+                            <div class="row-form" style="align-items: flex-end;"> 
+                            <div class="user-profile-small">
+                                <span class="icon icon-user"></span>
+                            </div>
+                            <p class="user-name">Angie_172</p>
+                        </div>
+                    </div>
+                        
+                        <div>
+                            <label for="titulo" class="label-pink">Descripción: </label>
+                            <p>Kindle, color negro, con funda de plástico. Marca: Amazon, modelo: Kindle Paperwhite.</p>
+                        </div>
+                        <div>
+                            <label for="titulo" class="label-pink">Lugar: </label>
+                            <p>Lo encontré en los pastos de Rectoría de la UNAM, cerca de la biblioteca central.</p>
+                        </div>
+                        <div>
+                            <label for="titulo" class="label-pink">Fecha:</label>
+                            <p>20/08/2026</p>
+                        </div>
+                        <div class="row-form" style="justify-content: flex-end; gap: var(--space-sm);">
+                            <button type="submit" class="icon-button" title="Agregar a favoritos">
+                                <span class="icon-small icon-favorite"></span>
+                            </button>
+                            <button type="submit" class="button-primary">
+                                <span class="icon-small icon-edit"></span> Escribe un comentario</button>
+                        </div>
+                        
+                    </div>
+            </div>
+            </article>
+        </section>
+        </div>
+    </div>
+        <aside class="column-right">
+            <div class="card column-form">
+                <h2>Publicar objeto</h2>
+                <form action="#" class="column-form-sm">
+                    <label for="titulo">Nombre del objeto</label>
+                    <input type="text" id="titulo" name="titulo" placeholder="Ej.Mochila" required>
+
+                    <label for="estatus">Estatus</label>
+                    <select id="estatus" name="estatus" required>
+                        <option value="predeterminado">Selecciona una opción</option>
+                        <option value="perdido">Perdido</option>
+                        <option value="encontrado">Encontrado</option>
+                        <option value="recuperado">Recuperado</option>
+                    </select>
+
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" name="descripcion" placeholder="Ej. Azul, grande, con estampado..." required></textarea>
+                    
+                    <label for="lugar">Lugar de extravio</label>
+                    <input type="text" id="lugar" name="lugar" placeholder="Ej. Parque Central" required>
+
+                    <label for="fecha">Fecha de extravio</label>
+                    <input type="date" id="fecha" name="fecha">
+
+                    <label for="imagen">Imagen del objeto</label>
+                    <input type="file" id="imagen" name="imagen" accept="image/*">
+
+                    <button type="submit" class="button-primary">
+                        <span class="icon-small icon-send"></span> Publicar</button>
+                </form>
+            </div>
+        </aside>
+
+    </div>
+</main>
+
+<footer class="column-form">
+    <nav class="navegation">
+        <ul>
+            <li>
+                <a class="button-footer " href="index.html">
+                    <span class="icon-small icon-navstar"></span> Inicio</a>
+            </li>
+            <li>
+                <a class="button-footer" href="favorites.html">
+                    <span class="icon-small icon-navstar"></span> Favoritos</a>
+            </li>
+            <li>
+                <a class="button-footer" href="myPosts.html">
+                    <span class="icon-small icon-navstar"></span> Mis publicaciones</a>
+            </li>
+            <li>
+                <a class="button-footer" href="profile.html">
+                    <span class="icon-small icon-navstar"></span> Perfil</a>
+            </li>
+        </ul>
+    </nav>
+    <p>&copy; 2026 Hey object!. Todos los derechos reservados.</p>
+</footer>
+    </body>
+</html>
